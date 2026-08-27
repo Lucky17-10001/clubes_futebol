@@ -1,0 +1,20 @@
+{
+  "name": "clubes_futebol",
+  "version": "1.0.0",
+  "description": "",
+  "main": "servidor/server.js",
+  "scripts": {
+    "dev": "node servidor/server.js"
+  },
+  "keywords": [
+    "clubes",
+    "jogos",
+    "pontos"
+  ],
+  "author": "lucky",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
